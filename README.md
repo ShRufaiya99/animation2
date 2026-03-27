@@ -9,11 +9,8 @@ Welcome to my collection of web animations! This repository focuses on creating 
 
 ### 💻 Technologies Used:
 - **HTML5:** For structured layout.
-- **CSS3:** For advanced animations, `@keyframes`, and transitions.
+- **CSS3:** For advanced animations and transitions.
 
-### 📖 How to Use:
-1. Clone the repository.
-2. Open `index.html` in any modern browser to see the animations in action.
 
 ---
 Created with ❤️ to master the art of CSS Motion.
